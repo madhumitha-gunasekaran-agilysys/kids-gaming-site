@@ -1,0 +1,63 @@
+/* Kids Gaming Site Styles - Mobile First */
+:root {
+  --primary: #FFDF00;
+  --accent: #004040;
+  --bg: #fffbe6;
+  --text: #222;
+  --radius: 1.2em;
+  --font-main: 'Comic Sans MS', 'Comic Neue', cursive, sans-serif;
+}
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+header, footer {
+  background: var(--primary);
+  color: var(--accent);
+  border-radius: var(--radius);
+  padding: 1em;
+  text-align: center;
+}
+header img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-bottom: 0.5em;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+  padding: 1em;
+}
+section {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 1em;
+}
+button, a {
+  font-size: 1.2em;
+  border-radius: var(--radius);
+  padding: 0.7em 1.2em;
+  background: var(--primary);
+  color: var(--accent);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:focus, a:focus {
+  outline: 2px solid var(--accent);
+  background: var(--accent);
+  color: var(--primary);
+}
+@media (min-width: 600px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* TODO: student exercise: Add more styles for games and countdown */

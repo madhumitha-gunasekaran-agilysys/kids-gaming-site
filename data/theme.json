@@ -1,0 +1,9 @@
+{
+  "colors": {
+    "primary": "#FFDF00",
+    "accent": "#004040",
+    "bg": "#fffbe6",
+    "text": "#222"
+  },
+  "font": "'Comic Sans MS', 'Comic Neue', cursive, sans-serif"
+}

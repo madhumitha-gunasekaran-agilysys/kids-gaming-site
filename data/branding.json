@@ -1,0 +1,24 @@
+{
+  "organizationName": "Kids Gaming Site",
+  "website": "https://example.com",
+  "email": "contact@example.com",
+  "mobile": "+1 234 567 8900",
+  "slogan": "Play, Learn, Grow!",
+  "colors": {"primary": "#FFDF00", "secondary": "#004040"},
+  "logo": {
+    "title": "assets/images/logo.png",
+    "favicon": "assets/icons/favicon.png"
+  },
+  "chatbot": {
+    "avatar": "assets/images/avatar.png",
+    "face": "assets/images/face.png"
+  },
+  "socialMedia": {
+    "blog": "https://example.com/blog",
+    "linkedin": "https://linkedin.com/company/example",
+    "instagram": "https://instagram.com/example",
+    "github": "https://github.com/example",
+    "x": "https://x.com/example",
+    "youtube": "https://youtube.com/@example"
+  }
+}

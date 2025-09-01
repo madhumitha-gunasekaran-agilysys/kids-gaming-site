@@ -1,0 +1,17 @@
+{
+  "siteTitle": "Kids Gaming Site",
+  "tagline": "Fun and Learning Combined!",
+  "countdown": "Next game event starts in 5 days!",
+  "games": [
+    {
+      "title": "Math Quest",
+      "description": "Solve math puzzles and unlock new levels!",
+      "link": "https://example.com/math-quest"
+    },
+    {
+      "title": "Word Wizard",
+      "description": "Test your vocabulary and spelling skills!",
+      "link": "https://example.com/word-wizard"
+    }
+  ]
+}
